@@ -8,14 +8,12 @@ from fastapi import FastAPI
 # user packages
 from orchestrator.graph import build_graph
 
-
 # returns a context manager instead of running the body
 # otherwise it would return a raw generator object ( any function using yield does this )
 @asynccontextmanager
 async def lifespan(app: FastAPI):
 
     # startup happens before yield and finish happens after yield
-    # checkpointer holds the db connection
     async with AsyncSqliteSaver.from_conn_string('factory.db') as db_checkpointer:
         builder = build_graph()
 
