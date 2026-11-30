@@ -1,0 +1,7 @@
+[tool.pytest.ini_options]
+
+# silences warnings
+asyncio_default_fixture_loop_scope = "function"
+
+# silences noise
+addopts = "-q"

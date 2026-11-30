@@ -1,0 +1,9 @@
+# <name>/ matches folders and sub-folders
+
+# python bytecode cache
+__pycache__/
+
+# replit generated folders/files
+.agents/
+.replit
+.pythonlibs/
