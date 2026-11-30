@@ -1,6 +1,8 @@
 ruff
+langsmith
 langgraph
 langgraph-checkpoint-sqlite
+httpx
 fastapi
 uvicorn
 pytest
