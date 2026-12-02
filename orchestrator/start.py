@@ -1,14 +1,17 @@
 # python packages
 from contextlib import asynccontextmanager
+import json
 
 # external packages
+from langsmith import traceable
 from langgraph.checkpoint.sqlite.aio import AsyncSqliteSaver
-from fastapi import FastAPI
+from fastapi import FastAPI, Request, BackgroundTasks, HTTPException
+import uvicorn
 
 # user packages
 from orchestrator.graph import build_graph
 
-# returns a context manager instead of running the body
+# returns a context manager
 # otherwise it would return a raw generator object ( any function using yield does this )
 @asynccontextmanager
 async def lifespan(app: FastAPI):
@@ -27,6 +30,22 @@ async def lifespan(app: FastAPI):
         yield None
 
 
-# lifespan represents 1 type of 3 events defined by ASGI
-# http, websocket, lifespan
+# lifespan represents 1 type of 3 events defined by ASGI - http, websocket, lifespan
 app = FastAPI(title="Software Factory", lifespan=lifespan)
+
+# health check
+@app.get("/health")
+async def health():
+    return {"status": "ok"}
+
+
+@traceable(run_type="chain")
+@app.post("/webhook/linear")
+async def webhook_linear(request: Request, background_tasks: BackgroundTasks):
+    body = await request.body()
+    payload = json.loads(body)
+    background_tasks.add_task(pipeline.run_pipeline, ticket_id, title, state_name)
+    return {"ok": True}
+
+if __name__ == "__main__":
+    uvicorn.run("start:app", reload=True)
