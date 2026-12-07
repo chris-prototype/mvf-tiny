@@ -1,3 +1,6 @@
+print("start.py is starting ...")
+
+
 # python packages
 from contextlib import asynccontextmanager
 import json
@@ -10,14 +13,15 @@ import uvicorn
 
 # user packages
 from orchestrator.graph import build_graph
+from orchestrator import pipeline
 
-# returns a context manager
-# otherwise it would return a raw generator object ( any function using yield does this )
+
+# returns a context manager, otherwise it would return a raw generator object ( b.c. of yield )
 @asynccontextmanager
 async def lifespan(app: FastAPI):
 
     # startup happens before yield and finish happens after yield
-    async with AsyncSqliteSaver.from_conn_string('factory.db') as db_checkpointer:
+    async with AsyncSqliteSaver.from_conn_string('../database/factory.db') as db_checkpointer:
         builder = build_graph()
 
         # langgraph will save the graph state at every step in the database
@@ -44,7 +48,7 @@ async def health():
 async def webhook_linear(request: Request, background_tasks: BackgroundTasks):
     body = await request.body()
     payload = json.loads(body)
-    background_tasks.add_task(pipeline.run_pipeline, ticket_id, title, state_name)
+    background_tasks.add_task(pipeline.run_pipeline, "ticket_id", "title", "state_name")
     return {"ok": True}
 
 if __name__ == "__main__":

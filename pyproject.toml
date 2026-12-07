@@ -3,5 +3,10 @@
 # silences warnings
 asyncio_default_fixture_loop_scope = "function"
 
+# silence pytest warning - langsmith uses deprecated things
+filterwarnings = [
+    "ignore::DeprecationWarning:langsmith.*",
+]
+
 # silences noise
 addopts = "-q"

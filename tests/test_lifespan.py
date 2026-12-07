@@ -16,11 +16,11 @@ async def test_lifespan():
     async with lifespan(app) as yielded:
         print("lifespan started: ", yielded)
 
-        # test graph
+        # test graph exists and has more than one node
         assert app.state.graph is not None
         assert len(app.state.graph.get_graph().nodes) > 0
 
-        # test db_checkpointer
+        # test db_checkpointer exists
         assert app.state.db_checkpointer is not None
     print("lifespan ended: ")
 

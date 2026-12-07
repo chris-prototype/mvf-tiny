@@ -1,3 +1,5 @@
+# test claude agent
+
 import asyncio
 from collections.abc import Iterable
 from claude_agent_sdk import ClaudeAgentOptions, ResultMessage, query as claude_query
@@ -33,6 +35,6 @@ async def main() -> None:
     if total_cost_usd is not None:
         print(f"Cost: ${total_cost_usd:.6f}")
 
-# defualt hello world is 15K tokens due to system prompt and tool schemas
-# 397 tokens after setting tools, system_prompt and max_turns
+# 15K tokens - system prompt, tool schemas
+# 397 tokens - explicitly set tools, system_prompt and max_turns
 asyncio.run(main())

@@ -8,7 +8,7 @@ MEMORY_DIR = Path("memory")
 AUDIT_DIR = Path("audit")
 TEMPLATE_PATH = MEMORY_DIR / "_template.md"
 SKILLS_DIR = Path(".claude/skills")
-DB_PATH = "factory.db"
+DB_PATH = "database/factory.db"
 
 
 # Secrets - check, check, 
