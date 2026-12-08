@@ -1,4 +1,4 @@
-print("start.py is starting ...")
+print("start.py is executing ...")
 
 
 # python packages
@@ -21,11 +21,13 @@ from orchestrator import pipeline
 async def lifespan(app: FastAPI):
 
     # startup happens before yield and finish happens after yield
+    # move the database and graph build outside of lifespan later possibly to enhance testing
     async with AsyncSqliteSaver.from_conn_string('../database/factory.db') as db_checkpointer:
         builder = build_graph()
 
         # langgraph will save the graph state at every step in the database
         graph = builder.compile(checkpointer=db_checkpointer)
+        pipeline.graph = graph
 
         # give access to routes and tests
         app.state.db_checkpointer = db_checkpointer

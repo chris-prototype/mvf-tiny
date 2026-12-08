@@ -5,3 +5,5 @@ pir(){
 }
 
 alias p='python'
+
+alias py='pytest -s'

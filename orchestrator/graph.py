@@ -1,3 +1,5 @@
+print("graph.py is executing ...")
+
 from typing import TypedDict, Annotated
 from langgraph.graph import StateGraph, END
 
@@ -11,6 +13,7 @@ class FactoryState(TypedDict):
 
 
 def pm_agent(state: FactoryState) -> dict:
+    print("function run: pm_agent ")
     return {}
 
 
