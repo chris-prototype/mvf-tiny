@@ -21,7 +21,8 @@ SLACK_WEBHOOK_URL = os.getenv("SLACK_WEBHOOK_URL", "")
 
 # More
 GITHUB_ORG = os.getenv("GITHUB_ORG", "chris-prototype")
-WORKSPACE_DIR = Path("/app/workspace")
+WORKSPACE_DIR = Path("/workspaces/mvf-tiny/workspaces")
+# WORKSPACE_DIR = Path("/app/workspace")
 
 
 # Timeouts

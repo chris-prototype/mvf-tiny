@@ -8,7 +8,7 @@ from orchestrator.run_claude import run_claude
 
 from orchestrator.pipeline_prompt import pipeline_prompt
 
-workspace = WORKSPACE_DIR / "temp"
+workspace = WORKSPACE_DIR / "test"
 workspace.mkdir(parents=True, exist_ok=True)
 
 graph = None
@@ -17,10 +17,10 @@ graph = None
 async def create_app_infra(ticket_id: str, title: str) -> tuple[str, str]:
     prompt = pipeline_prompt(
         github_org=GITHUB_ORG,
-        repo_name="repo_name",
+        repo_name="test",
         repo_full="repo_full",
-        title="title",
-        ticket_id="ticket_id",
+        title="title-test",
+        ticket_id="1",
     )
 
     # bash is a claude built in tool
