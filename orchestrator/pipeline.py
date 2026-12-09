@@ -3,14 +3,13 @@ print("pipeline.py is executing ...")
 import asyncio
 from langsmith import traceable
 from langgraph.graph.state import CompiledStateGraph
+
 from orchestrator.config import AGENT_TIMEOUT, PIPELINE_TIMEOUT, GITHUB_ORG, WORKSPACE_DIR, logger
 from orchestrator.run_claude import run_claude
-
 from orchestrator.pipeline_prompt import pipeline_prompt
 
 workspace = WORKSPACE_DIR / "test"
 workspace.mkdir(parents=True, exist_ok=True)
-
 graph = None
 
 @traceable(run_type="chain")
@@ -55,4 +54,3 @@ async def run_pipeline(ticket_id: str, title: str, state_name: str) -> None:
         "workspace_path": workspace_path,
     }
     await asyncio.wait_for(graph.ainvoke(initial, config), timeout=PIPELINE_TIMEOUT)    
-
