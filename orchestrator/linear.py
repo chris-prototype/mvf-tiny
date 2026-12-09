@@ -31,7 +31,6 @@ async def _linear_gql(query: str) -> dict[str, Any] | None:
 
 if __name__ == "__main__":
 
-
     
 """
 The authenticated user is known as the viewer and has a unique id or UUID similar to the issues.
@@ -46,7 +45,7 @@ print(asyncio.run(_linear_gql("{ viewer { id name } }")))
         }
     }
 }
-    
+
 Linear has 4 built in issues.  First user issue is at position 5
 
 print(asyncio.run(_linear_gql("{ issues { nodes { id identifier title } } }")))

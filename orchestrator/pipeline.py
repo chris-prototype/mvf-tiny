@@ -8,6 +8,7 @@ from orchestrator.config import AGENT_TIMEOUT, PIPELINE_TIMEOUT, GITHUB_ORG, WOR
 from orchestrator.run_claude import run_claude
 from orchestrator.pipeline_prompt import pipeline_prompt
 
+# resolves to /workspaces/mvf-tiny/workspaces/test"
 workspace = WORKSPACE_DIR / "test"
 workspace.mkdir(parents=True, exist_ok=True)
 graph = None
