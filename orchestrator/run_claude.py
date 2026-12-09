@@ -4,7 +4,7 @@ from pathlib import Path
 
 from claude_agent_sdk import ClaudeAgentOptions, query as claude_query
 
-
+# consider using gh instead of MCP to reduce token use
 async def run_claude(prompt: str, cwd: Path, allowed_tools: list[str], tools: list[str], permission_mode: str) -> str:
     options = ClaudeAgentOptions(
         cwd=str(cwd),
