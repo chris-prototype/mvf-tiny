@@ -22,3 +22,8 @@ async def run_claude(prompt: str, cwd: Path, allowed_tools: list[str], tools: li
     result = "".join(output_parts)
     Path(f"claude_output_{datetime.now():%Y%m%d_%H%M%S}.md").write_text(result, encoding="utf-8")
     return result
+
+'''
+setting_sources is unset so this script will look for ~/.claude and .claude in the cwd passed in
+note ~/.claude/settings.json can be overwritten by other clause setting.json files
+'''
