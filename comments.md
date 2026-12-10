@@ -25,3 +25,14 @@ There seems to be a disconnect between these two teams as seen in these two issu
 ## Reference
 
 - https://fastapi.tiangolo.com/reference/fastapi/
+
+
+## Hold for Later
+
+tools
+
+"Bash"
+
+allowed_tools
+
+"mcp__vercel__*", "mcp__supabase__*", "Bash"

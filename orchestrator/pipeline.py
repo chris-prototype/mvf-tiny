@@ -7,7 +7,7 @@ from langsmith import traceable
 from langgraph.graph.state import CompiledStateGraph
 
 from orchestrator.config import AGENT_TIMEOUT, PIPELINE_TIMEOUT, GITHUB_ORG, WORKSPACE_DIR, logger
-from orchestrator.run_claude import run_claude
+from agents.run_claude import run_claude
 from orchestrator.pipeline_prompt import pipeline_prompt
 
 workspace = WORKSPACE_DIR / "test"
@@ -27,11 +27,10 @@ async def create_app_infra(ticket_id: str, title: str) -> tuple[str, str]:
     await run_claude(
         prompt=prompt,
         cwd=workspace,
-        tools=[], # "Bash"
-        allowed_tools=["mcp__github__*"], # "Bash"
+        tools=[],
+        allowed_tools=["mcp__github__*"],
         permission_mode="bypassPermissions",
     )
-    # removed "mcp__vercel__*", "mcp__supabase__*"
     return "hold", "hold"
 
 @traceable(run_type="chain")
