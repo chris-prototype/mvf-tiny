@@ -7,3 +7,7 @@ pir(){
 alias p='python'
 
 alias py='pytest -s'
+
+alias c='clear'
+
+alias gha='gh auth status'

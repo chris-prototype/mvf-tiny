@@ -1,6 +1,8 @@
 print("pipeline.py is executing ...")
 
 import asyncio
+from pathlib import Path
+
 from langsmith import traceable
 from langgraph.graph.state import CompiledStateGraph
 
@@ -8,7 +10,6 @@ from orchestrator.config import AGENT_TIMEOUT, PIPELINE_TIMEOUT, GITHUB_ORG, WOR
 from orchestrator.run_claude import run_claude
 from orchestrator.pipeline_prompt import pipeline_prompt
 
-# resolves to /workspaces/mvf-tiny/workspaces/test"
 workspace = WORKSPACE_DIR / "test"
 workspace.mkdir(parents=True, exist_ok=True)
 graph = None
@@ -23,13 +24,11 @@ async def create_app_infra(ticket_id: str, title: str) -> tuple[str, str]:
         ticket_id="1",
     )
 
-    # bash is a claude built in tool
-    # now json schemas are omitted for all other tools
     await run_claude(
         prompt=prompt,
         cwd=workspace,
-        tools=["Bash"],
-        allowed_tools=["Bash", "mcp__github__*"],
+        tools=[], # "Bash"
+        allowed_tools=["mcp__github__*"], # "Bash"
         permission_mode="bypassPermissions",
     )
     # removed "mcp__vercel__*", "mcp__supabase__*"
