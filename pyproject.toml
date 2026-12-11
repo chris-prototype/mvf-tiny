@@ -1,12 +1,14 @@
+# this is a section header
+# toml - tom's ( github cofounder ) obvious minimal language
 [tool.pytest.ini_options]
 
-# silences warnings
+# suppresses loop scope warnings
 asyncio_default_fixture_loop_scope = "function"
 
-# silence pytest warning - langsmith uses deprecated things
+# silences deprecation warnings from langsmith
 filterwarnings = [
     "ignore::DeprecationWarning:langsmith.*",
 ]
 
-# silences noise
+# passes -q option to pytest cli to quiet the output
 addopts = "-q"
