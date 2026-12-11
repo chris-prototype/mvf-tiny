@@ -6,7 +6,8 @@ pir(){
 
 alias p='python'
 
-alias py='pytest -s'
+# pytest is configured in pyproject.toml
+alias py='pytest'
 
 alias c='clear'
 
