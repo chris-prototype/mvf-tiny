@@ -11,4 +11,5 @@ filterwarnings = [
 ]
 
 # passes -q option to pytest cli to quiet the output
-addopts = "-q"
+# passes -s to allow print statements to still print to the console
+addopts = "-qs"
