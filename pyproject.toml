@@ -1,5 +1,7 @@
-# this is a section header
+# pyproject.toml is similar to JavaScripts package.json
 # toml - tom's ( github cofounder ) obvious minimal language
+
+# this is a section header for pytest
 [tool.pytest.ini_options]
 
 # suppresses loop scope warnings
