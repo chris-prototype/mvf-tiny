@@ -1,7 +1,31 @@
 # pyproject.toml is similar to JavaScripts package.json
 # toml - tom's ( github cofounder ) obvious minimal language
 
+#
+# this is a section for project metadata and dependencies
+#
+
+# install using pip install .
+[project]
+name = "mvf-tiny"
+dependencies = [
+    "ruff",
+    "langsmith",
+    "langgraph",
+    "langgraph-checkpoint-sqlite",
+    "httpx",
+    "fastapi",
+    "uvicorn",
+    "pytest",
+    "pytest-asyncio",
+    "claude-agent-sdk",
+    "anthropic",
+]
+
+#
 # this is a section header for pytest
+#
+
 [tool.pytest.ini_options]
 
 # suppresses loop scope warnings
