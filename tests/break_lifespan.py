@@ -22,6 +22,8 @@ async def test_lifespan():
 
         # test db_checkpointer exists
         assert app.state.db_checkpointer is not None
+        print("nodes", list(app.state.graph.get_graph().nodes))
     print("lifespan ended: ")
 
-asyncio.run(test_lifespan())
+if __name__ == "__main__":
+    asyncio.run(test_lifespan())
