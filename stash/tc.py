@@ -22,4 +22,4 @@ usage = message.usage
 print("Usage:", usage)
 print(f"Total tokens: {usage.input_tokens + usage.output_tokens}")
 
-# hello world uses 28 tokens
+# uses 28 tokens
