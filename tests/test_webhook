@@ -14,7 +14,7 @@ def save_to_file(payload):
 @app.post("/webhook/linear")
 async def test_webhook(request: Request):
     payload = await request.json()
-    print(json.dumps(payload, indent=2), flush=True)
+    print("test_webhook: webhook received ...")
     save_to_file(payload)
     return {"ok": True}
 
