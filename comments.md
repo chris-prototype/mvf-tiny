@@ -36,3 +36,7 @@ tools
 allowed_tools
 
 "mcp__vercel__*", "mcp__supabase__*", "Bash"
+
+## Notes
+
+ - GH_TOKEN is used by both the github MCP and the command line tool - gh
