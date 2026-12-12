@@ -1,4 +1,4 @@
-# verified output from Linear API
+# verified output from Linear API, compare to webhook data
 LINEAR_ISSUES_SHAPE = {
     "data": {
         "issues": {
