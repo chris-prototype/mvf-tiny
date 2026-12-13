@@ -1,5 +1,11 @@
 # MVF-Tiny
 
+## ToDo
+ - Using bypass permissions is redundant; use it or allowed tools
+ - make claude agent options hard coded in and have different clause agents 
+ - claude core and build claude skills from them; perhaps like a class hierarchy
+
+
 ## Design Tradeoffs
 
  - Consider using shell instead of MCP to reduce token use
