@@ -29,6 +29,7 @@ dependencies = [
 [tool.pytest.ini_options]
 
 # suppresses loop scope warnings
+# provides a fresh event loop for each test
 asyncio_default_fixture_loop_scope = "function"
 
 # silences deprecation warnings from langsmith
