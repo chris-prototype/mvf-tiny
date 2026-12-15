@@ -1,1 +1,69 @@
-test
+{
+  "action": "update",
+  "actor": {
+    "id": "c7d502e0-4264-4c20-8ad7-d6ff237834dd",
+    "name": "chris",
+    "email": "chris.temp.level.0@gmail.com",
+    "avatarUrl": "https://public.linear.app/c7d502e0-4264-4c20-8ad7-d6ff237834dd/384e6108-b79b-40ba-830c-1f32a7c04464",
+    "url": "https://linear.app/test-00000/profiles/chris.temp.level.0",
+    "type": "user"
+  },
+  "createdAt": "2026-12-12T19:25:53.538Z",
+  "updatedFrom": {
+    "updatedAt": "2026-12-12T19:25:30.954Z",
+    "title": "Create a minimal \"Hello World\" web application"
+  },
+  "url": "https://linear.app/test-00000/issue/TES-5/create-a-minimal-hello-world-web-application",
+  "type": "Issue",
+  "organizationId": "fb3664d2-8dfe-4bc6-99c9-35d484147aec",
+  "data": {
+    "id": "d96ae94c-2f08-47ad-ace9-a8e5230bf181",
+    "createdAt": "2026-11-07T18:11:22.611Z",
+    "updatedAt": "2026-12-12T19:25:53.537Z",
+    "number": 5,
+    "title": "Create a minimal \"Hello World\" web application.",
+    "priority": 0,
+    "sortOrder": 43,
+    "prioritySortOrder": 73.04,
+    "slaType": "all",
+    "addedToProjectAt": "2026-11-07T18:11:22.629Z",
+    "addedToTeamAt": "2026-11-07T18:11:22.629Z",
+    "labelIds": [],
+    "teamId": "4d8266c3-2c1c-4b0f-a084-bced2d211ea2",
+    "projectId": "e873e0f6-ecc7-4fe7-bf6a-60f4af5789f2",
+    "previousIdentifiers": [],
+    "creatorId": "c7d502e0-4264-4c20-8ad7-d6ff237834dd",
+    "stateId": "ca901c65-f561-4c7e-a4c1-a32e8d7e3cce",
+    "reactionData": [],
+    "priorityLabel": "No priority",
+    "inheritsSharedAccess": false,
+    "botActor": null,
+    "identifier": "TES-5",
+    "url": "https://linear.app/test-00000/issue/TES-5/create-a-minimal-hello-world-web-application",
+    "subscriberIds": [
+      "c7d502e0-4264-4c20-8ad7-d6ff237834dd"
+    ],
+    "project": {
+      "id": "e873e0f6-ecc7-4fe7-bf6a-60f4af5789f2",
+      "name": "test-0",
+      "url": "https://linear.app/test-00000/project/test-0-29a7d38d712c"
+    },
+    "state": {
+      "id": "ca901c65-f561-4c7e-a4c1-a32e8d7e3cce",
+      "color": "#bec2c8",
+      "name": "Backlog",
+      "type": "backlog"
+    },
+    "team": {
+      "id": "4d8266c3-2c1c-4b0f-a084-bced2d211ea2",
+      "key": "TES",
+      "name": "Test"
+    },
+    "labels": [],
+    "releases": [],
+    "description": "## Objective\n\nCreate a minimal web application that renders the text \"Hello, World!\" in the user's web browser.  This will be a minimum viable app. \n\n## Requirements\n\n1. **Frontend Display:**\n   * Render a web page displaying the exact text: `Hello, World!`.\n2. **Project Structure:**\n   * Keep the setup as lightweight as possible.\n\n## Acceptance Criteria\n\n- [ ] Navigating to the local web server displays `Hello, World!` clearly on the screen.\n- [ ] No visual errors or broken assets on page load.\n\n## Technical Constraints & Scope\n\n* **Out of Scope:** Styling/CSS frameworks, backend APIs, database connections, authentication, or automated CI/CD pipelines.\n* **Language/Stack:** Standard HTML5 / JavaScript (or minimal React/Vite template if specified by repository conventions).",
+    "descriptionData": "{\"type\":\"doc\",\"content\":[{\"type\":\"heading\",\"attrs\":{\"level\":2,\"id\":\"089a1756-32fa-4b7f-95e9-41d6f1d12e5f\"},\"content\":[{\"type\":\"text\",\"text\":\"Objective\",\"marks\":[{\"type\":\"attribution\",\"attrs\":{\"userId\":\"c7d502e0-4264-4c20-8ad7-d6ff237834dd\",\"actorType\":\"user\"}}]}]},{\"type\":\"paragraph\",\"content\":[{\"type\":\"text\",\"text\":\"Create a minimal web application that renders the text \\\"Hello, World!\\\" in the user's web browser.  This will be a minimum viable app. \",\"marks\":[{\"type\":\"attribution\",\"attrs\":{\"userId\":\"c7d502e0-4264-4c20-8ad7-d6ff237834dd\",\"actorType\":\"user\"}}]}]},{\"type\":\"heading\",\"attrs\":{\"level\":2,\"id\":\"49139eee-b9c8-48da-8ac2-d66dad47fc37\"},\"content\":[{\"type\":\"text\",\"text\":\"Requirements\",\"marks\":[{\"type\":\"attribution\",\"attrs\":{\"userId\":\"c7d502e0-4264-4c20-8ad7-d6ff237834dd\",\"actorType\":\"user\"}}]}]},{\"type\":\"ordered_list\",\"attrs\":{\"order\":1},\"content\":[{\"type\":\"list_item\",\"content\":[{\"type\":\"paragraph\",\"content\":[{\"type\":\"text\",\"text\":\"Frontend Display:\",\"marks\":[{\"type\":\"strong\",\"attrs\":{}},{\"type\":\"attribution\",\"attrs\":{\"userId\":\"c7d502e0-4264-4c20-8ad7-d6ff237834dd\",\"actorType\":\"user\"}}]}]},{\"type\":\"bullet_list\",\"content\":[{\"type\":\"list_item\",\"content\":[{\"type\":\"paragraph\",\"content\":[{\"type\":\"text\",\"text\":\"Render a web page displaying the exact text: \",\"marks\":[{\"type\":\"attribution\",\"attrs\":{\"userId\":\"c7d502e0-4264-4c20-8ad7-d6ff237834dd\",\"actorType\":\"user\"}}]},{\"type\":\"text\",\"text\":\"Hello, World!\",\"marks\":[{\"type\":\"attribution\",\"attrs\":{\"userId\":\"c7d502e0-4264-4c20-8ad7-d6ff237834dd\",\"actorType\":\"user\"}},{\"type\":\"code\",\"attrs\":{}}]},{\"type\":\"text\",\"text\":\".\",\"marks\":[{\"type\":\"attribution\",\"attrs\":{\"userId\":\"c7d502e0-4264-4c20-8ad7-d6ff237834dd\",\"actorType\":\"user\"}}]}]}]}]}]},{\"type\":\"list_item\",\"content\":[{\"type\":\"paragraph\",\"content\":[{\"type\":\"text\",\"text\":\"Project Structure:\",\"marks\":[{\"type\":\"strong\",\"attrs\":{}},{\"type\":\"attribution\",\"attrs\":{\"userId\":\"c7d502e0-4264-4c20-8ad7-d6ff237834dd\",\"actorType\":\"user\"}}]}]},{\"type\":\"bullet_list\",\"content\":[{\"type\":\"list_item\",\"content\":[{\"type\":\"paragraph\",\"content\":[{\"type\":\"text\",\"text\":\"Keep the setup as lightweight as possible.\",\"marks\":[{\"type\":\"attribution\",\"attrs\":{\"userId\":\"c7d502e0-4264-4c20-8ad7-d6ff237834dd\",\"actorType\":\"user\"}}]}]}]}]}]}]},{\"type\":\"heading\",\"attrs\":{\"level\":2,\"id\":\"19c76e4a-7c0f-4c32-ab8c-92fab464319c\"},\"content\":[{\"type\":\"text\",\"text\":\"Acceptance Criteria\",\"marks\":[{\"type\":\"attribution\",\"attrs\":{\"userId\":\"c7d502e0-4264-4c20-8ad7-d6ff237834dd\",\"actorType\":\"user\"}}]}]},{\"type\":\"todo_list\",\"content\":[{\"type\":\"todo_item\",\"attrs\":{\"done\":false},\"content\":[{\"type\":\"paragraph\",\"content\":[{\"type\":\"text\",\"text\":\"Navigating to the local web server displays \",\"marks\":[{\"type\":\"attribution\",\"attrs\":{\"userId\":\"c7d502e0-4264-4c20-8ad7-d6ff237834dd\",\"actorType\":\"user\"}}]},{\"type\":\"text\",\"text\":\"Hello, World!\",\"marks\":[{\"type\":\"code\",\"attrs\":{}},{\"type\":\"attribution\",\"attrs\":{\"userId\":\"c7d502e0-4264-4c20-8ad7-d6ff237834dd\",\"actorType\":\"user\"}}]},{\"type\":\"text\",\"text\":\" clearly on the screen.\",\"marks\":[{\"type\":\"attribution\",\"attrs\":{\"userId\":\"c7d502e0-4264-4c20-8ad7-d6ff237834dd\",\"actorType\":\"user\"}}]}]}]},{\"type\":\"todo_item\",\"attrs\":{\"done\":false},\"content\":[{\"type\":\"paragraph\",\"content\":[{\"type\":\"text\",\"text\":\"No visual errors or broken assets on page load.\",\"marks\":[{\"type\":\"attribution\",\"attrs\":{\"userId\":\"c7d502e0-4264-4c20-8ad7-d6ff237834dd\",\"actorType\":\"user\"}}]}]}]}]},{\"type\":\"heading\",\"attrs\":{\"level\":2,\"id\":\"d73a4f85-c8c2-4da3-bc2e-40d771c842f3\"},\"content\":[{\"type\":\"text\",\"text\":\"Technical Constraints & Scope\",\"marks\":[{\"type\":\"attribution\",\"attrs\":{\"userId\":\"c7d502e0-4264-4c20-8ad7-d6ff237834dd\",\"actorType\":\"user\"}}]}]},{\"type\":\"bullet_list\",\"content\":[{\"type\":\"list_item\",\"content\":[{\"type\":\"paragraph\",\"content\":[{\"type\":\"text\",\"text\":\"Out of Scope:\",\"marks\":[{\"type\":\"strong\",\"attrs\":{}},{\"type\":\"attribution\",\"attrs\":{\"userId\":\"c7d502e0-4264-4c20-8ad7-d6ff237834dd\",\"actorType\":\"user\"}}]},{\"type\":\"text\",\"text\":\" Styling/CSS frameworks, backend APIs, database connections, authentication, or automated CI/CD pipelines.\",\"marks\":[{\"type\":\"attribution\",\"attrs\":{\"userId\":\"c7d502e0-4264-4c20-8ad7-d6ff237834dd\",\"actorType\":\"user\"}}]}]}]},{\"type\":\"list_item\",\"content\":[{\"type\":\"paragraph\",\"content\":[{\"type\":\"text\",\"text\":\"Language/Stack:\",\"marks\":[{\"type\":\"strong\",\"attrs\":{}},{\"type\":\"attribution\",\"attrs\":{\"userId\":\"c7d502e0-4264-4c20-8ad7-d6ff237834dd\",\"actorType\":\"user\"}}]},{\"type\":\"text\",\"text\":\" Standard HTML5 / JavaScript (or minimal React/Vite template if specified by repository conventions).\",\"marks\":[{\"type\":\"attribution\",\"attrs\":{\"userId\":\"c7d502e0-4264-4c20-8ad7-d6ff237834dd\",\"actorType\":\"user\"}}]}]}]}]}]}"
+  },
+  "webhookTimestamp": 1797103553725,
+  "webhookId": "26a33346-3419-452b-82aa-3880e0d7f832"
+}
