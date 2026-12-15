@@ -27,9 +27,6 @@ async def create_app_infra(ticket_id: str, title: str) -> tuple[str, str]:
     await run_claude(
         prompt=prompt,
         cwd=workspace,
-        tools=[],
-        allowed_tools=["mcp__github__*"],
-        permission_mode="bypassPermissions",
     )
     return "hold", "hold"
 
