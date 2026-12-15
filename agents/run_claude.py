@@ -1,7 +1,10 @@
 from collections.abc import Iterable
 from pathlib import Path
-from claude_agent_sdk import ClaudeAgentOptions, query as claude_query
+
+from claude_agent_sdk import ClaudeAgentOptions
+from claude_agent_sdk import query as claude_query
 from helper.timestamp_file import timestamp_file
+
 
 async def run_claude(prompt: str, cwd: Path) -> str:
     options = ClaudeAgentOptions(

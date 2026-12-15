@@ -1,9 +1,11 @@
 # <name>/ matches folders and sub-folders
 
-# python bytecode cache
+# python, pytest, and ruff caches
 __pycache__/
+.pytest_cache/
+.ruff_cache/
 
-# replit generated folders/files
+# replit configuration and environment
 .agents/
 .replit
 .pythonlibs/

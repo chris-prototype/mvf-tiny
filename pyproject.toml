@@ -40,3 +40,10 @@ filterwarnings = [
 # passes -q option to pytest cli to quiet the output
 # passes -s to allow print statements to still print to the console
 addopts = "-qs"
+
+
+# ruff check .
+
+# Run in this order
+# ruff check --fix
+# ruff format . 
