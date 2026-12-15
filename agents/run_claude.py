@@ -8,13 +8,12 @@ async def run_claude(prompt: str, cwd: Path) -> str:
         stderr=lambda line: print(f"[claude stderr] {line}"),
         cwd=str(cwd),
         
-        # set tool use to minimum to reduce tokens and prevent mistakes
-        # default is None; setting explicitly, use "bypassPermissions" for open access
+        # set minimum tool use to reduce tokens and prevent mistakes
+        # default is None but setting explicitly; use "bypassPermissions" for open access
         permission_mode=None,
         tools=["Bash"],
         allowed_tools=["Bash", "mcp__github__*", "mcp__vercel__*"],
         mcp_servers = "/workspaces/mvf-tiny/.claude/.mcp.json"
-
     )
 
     output_parts: list[str] = []
