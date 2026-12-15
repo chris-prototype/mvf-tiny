@@ -9,6 +9,7 @@
 [project]
 name = "mvf-tiny"
 dependencies = [
+    "ty",
     "ruff",
     "langsmith",
     "langgraph",
