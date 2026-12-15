@@ -10,6 +10,7 @@ def test_integration():
     with TestClient(app) as client:
         assert client.post("/webhook/linear", json={}).json() == {"ok": True}
 
+
 # does not call lifespan
 # def test_start():
 #     assert TestClient(app).post("/webhook/linear", json={}).json() == {"ok": True}

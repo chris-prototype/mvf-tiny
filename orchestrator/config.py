@@ -12,7 +12,7 @@ SKILLS_DIR = Path(".claude/skills")
 DB_PATH = "database/factory.db"
 
 
-# Secrets - check, check, 
+# Secrets - check, check,
 LINEAR_API_KEY = os.getenv("LINEAR_API_KEY", "")
 LINEAR_WEBHOOK_SECRET = os.getenv("LINEAR_WEBHOOK_SECRET", "")
 SLACK_WEBHOOK_URL = os.getenv("SLACK_WEBHOOK_URL", "")

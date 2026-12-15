@@ -1,8 +1,10 @@
 print("pipeline_prompt.py is executing ...")
 
 
-def pipeline_prompt(github_org: str, repo_name: str, repo_full: str, title: str, ticket_id: str) -> str:
-    
+def pipeline_prompt(
+    github_org: str, repo_name: str, repo_full: str, title: str, ticket_id: str
+) -> str:
+
     return f"""
 Set up the infrastructure for a new app. Do these steps in order:
  

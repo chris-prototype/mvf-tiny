@@ -4,8 +4,8 @@ from anthropic import Anthropic
 
 client = Anthropic()
 
-system_prompt="You are a concise assistant"
-user_prompt="What is 1 + 1"
+system_prompt = "You are a concise assistant"
+user_prompt = "What is 1 + 1"
 
 message = client.messages.create(
     model="claude-haiku-5-5",

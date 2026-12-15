@@ -7,6 +7,7 @@ from orchestrator.start import lifespan
 
 app = FastAPI()
 
+
 # pytest counts test_ as one test
 # integration test
 @pytest.mark.asyncio
@@ -24,6 +25,7 @@ async def test_lifespan():
         assert app.state.db_checkpointer is not None
         print("nodes", list(app.state.graph.get_graph().nodes))
     print("lifespan ended: ")
+
 
 if __name__ == "__main__":
     asyncio.run(test_lifespan())

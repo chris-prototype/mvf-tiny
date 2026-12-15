@@ -17,6 +17,7 @@ workspace = WORKSPACE_DIR / "test"
 workspace.mkdir(parents=True, exist_ok=True)
 graph = None
 
+
 @traceable(run_type="chain")
 async def create_app_infra(ticket_id: str, title: str) -> tuple[str, str]:
     prompt = pipeline_prompt(
@@ -32,6 +33,7 @@ async def create_app_infra(ticket_id: str, title: str) -> tuple[str, str]:
         cwd=workspace,
     )
     return "hold", "hold"
+
 
 @traceable(run_type="chain")
 async def run_pipeline(ticket_id: str, title: str, state_name: str) -> None:
@@ -52,4 +54,4 @@ async def run_pipeline(ticket_id: str, title: str, state_name: str) -> None:
         "repo_name": repo_full,
         "workspace_path": workspace_path,
     }
-    await asyncio.wait_for(graph.ainvoke(initial, config), timeout=PIPELINE_TIMEOUT)    
+    await asyncio.wait_for(graph.ainvoke(initial, config), timeout=PIPELINE_TIMEOUT)

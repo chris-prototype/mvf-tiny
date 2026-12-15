@@ -27,7 +27,7 @@ async def _linear_gql(query: str) -> dict[str, Any] | None:
 
     return resp.json()
 
-    
+
 """
 The authenticated user is known as the viewer and has a unique id or UUID similar to the issues.
 
