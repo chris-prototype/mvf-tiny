@@ -20,6 +20,7 @@ dependencies = [
     "pytest-asyncio",
     "claude-agent-sdk",
     "anthropic",
+    "pre-commit",
 ]
 
 #
