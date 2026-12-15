@@ -1,9 +1,8 @@
 print("config.py is executing ...")
 
-import os
 import logging
+import os
 from pathlib import Path
-
 
 # Directories
 MEMORY_DIR = Path("memory")

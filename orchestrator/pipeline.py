@@ -1,13 +1,16 @@
 print("pipeline.py is executing ...")
 
 import asyncio
-from pathlib import Path
 
 from langsmith import traceable
-from langgraph.graph.state import CompiledStateGraph
+from orchestrator.state import FactoryState
 
-from orchestrator.config import AGENT_TIMEOUT, PIPELINE_TIMEOUT, GITHUB_ORG, WORKSPACE_DIR, logger
 from agents.run_claude import run_claude
+from orchestrator.config import (
+    GITHUB_ORG,
+    PIPELINE_TIMEOUT,
+    WORKSPACE_DIR,
+)
 from orchestrator.pipeline_prompt import pipeline_prompt
 
 workspace = WORKSPACE_DIR / "test"

@@ -1,3 +1,8 @@
+import re
+
+from orchestrator.state import FactoryState
+
+
 def _slugify(title: str) -> str:
     """Turn a ticket title into a valid GitHub repo name."""
     slug = title.lower().strip()
@@ -8,6 +13,6 @@ def _slugify(title: str) -> str:
 
 
 initial: FactoryState = {
-    "ticket_id": ticket_id,
-    "title": title,
+    "ticket_id": "ticket_id",
+    "title": "title",
 }

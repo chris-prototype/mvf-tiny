@@ -1,7 +1,8 @@
 print("graph.py is executing ...")
 
-from typing import TypedDict, Annotated
-from langgraph.graph import StateGraph, END
+from typing import Annotated, TypedDict
+
+from langgraph.graph import END, StateGraph
 
 
 def _last(a: str, b: str) -> str:

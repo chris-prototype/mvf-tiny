@@ -1,4 +1,3 @@
-import asyncio
 import os
 from typing import Any
 
@@ -19,17 +18,14 @@ async def _linear_gql(query: str) -> dict[str, Any] | None:
                 headers={"Authorization": os.environ["LINEAR_API_KEY"]},
             )
 
-    # catches errors including timeout
-    except Exception as e:
+    # catches timeout errors
+    except TimeoutError as e:
         return {"error": e}
 
     if resp.status_code != 200:
         return {"error": resp.status_code}
 
     return resp.json()
-
-
-if __name__ == "__main__":
 
     
 """

@@ -2,7 +2,9 @@
 
 import asyncio
 from collections.abc import Iterable
-from claude_agent_sdk import ClaudeAgentOptions, ResultMessage, query as claude_query
+
+from claude_agent_sdk import ClaudeAgentOptions, ResultMessage
+from claude_agent_sdk import query as claude_query
 
 
 async def main() -> None:

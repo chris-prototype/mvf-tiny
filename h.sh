@@ -8,10 +8,10 @@ alias p='python'
 
 # pytest is configured in pyproject.toml
 alias py='pytest'
-
 alias c='clear'
-
 alias gha='gh auth status'
+alias rcf='ruff check --fix'
+alias rf='ruff format .'
 
 
 # put in ~/.bashrc to have access for every shell

@@ -9,7 +9,7 @@ Set up the infrastructure for a new app. Do these steps in order:
 ## 1. Create GitHub repo
  
 Use the GitHub MCP to create a new repository:
-- Owner: `{GITHUB_ORG}`
+- Owner: `{github_org}`
 - Name: `{repo_name}`
 - Description: `{title} (built by software factory from {ticket_id})`
 - Private: false

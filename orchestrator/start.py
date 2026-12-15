@@ -1,18 +1,20 @@
 print("start.py is executing ...")
 
 # python packages
-from contextlib import asynccontextmanager
 import json
+from contextlib import asynccontextmanager
+
+import uvicorn
+from fastapi import BackgroundTasks, FastAPI, Request
+from langgraph.checkpoint.sqlite.aio import AsyncSqliteSaver
 
 # external packages
 from langsmith import traceable
-from langgraph.checkpoint.sqlite.aio import AsyncSqliteSaver
-from fastapi import FastAPI, Request, BackgroundTasks, HTTPException
-import uvicorn
+
+from orchestrator import pipeline
 
 # user packages
 from orchestrator.graph import build_graph
-from orchestrator import pipeline
 
 
 # returns a context manager, otherwise it would return a raw generator object ( b.c. of yield )
@@ -49,6 +51,7 @@ async def health():
 async def webhook_linear(request: Request, background_tasks: BackgroundTasks):
     body = await request.body()
     payload = json.loads(body)
+    print(payload)
     background_tasks.add_task(pipeline.run_pipeline, "ticket_id", "title", "state_name")
     return {"ok": True}
 

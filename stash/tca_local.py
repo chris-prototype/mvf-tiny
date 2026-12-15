@@ -1,7 +1,9 @@
 # test claude agent local
 
 import asyncio
-from claude_agent_sdk import ClaudeAgentOptions, SystemMessage, query as claude_query
+
+from claude_agent_sdk import ClaudeAgentOptions, SystemMessage
+from claude_agent_sdk import query as claude_query
 
 
 async def main() -> None:
