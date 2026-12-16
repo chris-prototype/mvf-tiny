@@ -1,5 +1,7 @@
 {
+  // files.exclude hides matching files as well as directories
   "files.exclude": {
+    "out": true,
     "**/__pycache__": true,
     "**/.pytest_cache": true,
     "**/.ruff_cache": true
