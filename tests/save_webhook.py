@@ -1,5 +1,7 @@
+# python libraries
 import json
 
+# external libraries
 import uvicorn
 from fastapi import FastAPI, Request
 
