@@ -13,9 +13,8 @@ Set up the infrastructure for a new app. Do these steps in order:
 Use the GitHub MCP to create a new repository:
 - Owner: `{github_org}`
 - Name: `{repo_name}`
-- Description: `{title} (built by software factory from {ticket_id})`
+- Description: `{title}`
 - Private: false
-- Auto-init: true (so it has a default branch)
  
 Then clone it: `git clone https://github.com/{repo_full}.git .`
  

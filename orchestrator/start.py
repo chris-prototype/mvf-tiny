@@ -4,17 +4,16 @@ print("start.py is executing ...")
 import json
 from contextlib import asynccontextmanager
 
+# external packages
 import uvicorn
 from fastapi import BackgroundTasks, FastAPI, Request
 from langgraph.checkpoint.sqlite.aio import AsyncSqliteSaver
-
-# external packages
 from langsmith import traceable
 
-from orchestrator import pipeline
-
 # user packages
+from orchestrator import pipeline
 from orchestrator.graph import build_graph
+from orchestrator.linear_wh_dataclass import extract_linear_webhook_fields
 
 
 # returns a context manager, otherwise it would return a raw generator object ( b.c. of yield )
@@ -54,8 +53,13 @@ async def health():
 async def webhook_linear(request: Request, background_tasks: BackgroundTasks):
     body = await request.body()
     payload = json.loads(body)
-    print(payload)
-    background_tasks.add_task(pipeline.run_pipeline, "ticket_id", "title", "state_name")
+    fields = extract_linear_webhook_fields(payload)
+    # print(fields)
+
+    # this will run run_pipeline in the background
+    background_tasks.add_task(
+        pipeline.run_pipeline, fields.ticket_id, fields.title, fields.state_type
+    )
     return {"ok": True}
 
 

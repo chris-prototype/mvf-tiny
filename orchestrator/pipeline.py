@@ -3,7 +3,6 @@ print("pipeline.py is executing ...")
 import asyncio
 
 from langsmith import traceable
-from orchestrator.state import FactoryState
 
 from agents.run_claude import run_claude
 from orchestrator.config import (
@@ -11,21 +10,25 @@ from orchestrator.config import (
     PIPELINE_TIMEOUT,
     WORKSPACE_DIR,
 )
+from orchestrator.graph import FactoryState
+from orchestrator.pipeline_helper import slugify
 from orchestrator.pipeline_prompt import pipeline_prompt
 
-workspace = WORKSPACE_DIR / "test"
+# add / some_dir later to refine
+workspace = WORKSPACE_DIR
 workspace.mkdir(parents=True, exist_ok=True)
 graph = None
 
 
 @traceable(run_type="chain")
 async def create_app_infra(ticket_id: str, title: str) -> tuple[str, str]:
+    repo_name = slugify(title)
     prompt = pipeline_prompt(
         github_org=GITHUB_ORG,
-        repo_name="test",
-        repo_full="repo_full",
-        title="title-test",
-        ticket_id="1",
+        repo_name=repo_name,
+        repo_full=f"{GITHUB_ORG}/{repo_name}",
+        title=title,
+        ticket_id=ticket_id,
     )
 
     await run_claude(
@@ -35,23 +38,20 @@ async def create_app_infra(ticket_id: str, title: str) -> tuple[str, str]:
     return "hold", "hold"
 
 
+# background_tasks.add_task(pipeline.run_pipeline, fields.ticket_id, fields.title, fields.state_type)
 @traceable(run_type="chain")
-async def run_pipeline(ticket_id: str, title: str, state_name: str) -> None:
+async def run_pipeline(ticket_id: str, title: str, state_type: str) -> None:
 
-    # create the infrastructure
-    repo_full, workspace_path = await create_app_infra(ticket_id, title)
+    # print(locals())
 
-    # invoke the graph
+    # create the infrastructure using an agent
+    # repo_full, workspace_path = await create_app_infra(ticket_id, title)
+
+    # invoke the graph using ticket_id, title, state_type
     config = {"configurable": {"thread_id": ticket_id}}
     initial: FactoryState = {
         "ticket_id": ticket_id,
         "title": title,
-        "current_state": state_name,
-        "error": "",
-        "parent_issue_id": "",
-        "subtasks": [],
-        "stage_sub_issues": "fill-later_stage_subs",
-        "repo_name": repo_full,
-        "workspace_path": workspace_path,
+        "current_state": state_type,
     }
     await asyncio.wait_for(graph.ainvoke(initial, config), timeout=PIPELINE_TIMEOUT)
