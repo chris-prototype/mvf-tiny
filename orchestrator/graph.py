@@ -11,6 +11,8 @@ def _last(a: str, b: str) -> str:
 
 class FactoryState(TypedDict):
     ticket_id: Annotated[str, _last]
+    title: Annotated[str, _last]
+    current_state: Annotated[str, _last]
 
 
 def pm_agent(state: FactoryState) -> dict:
@@ -23,8 +25,9 @@ def gate_1(state: FactoryState) -> dict:
 
 
 def build_graph() -> StateGraph:
-    builder = StateGraph(FactoryState)
 
+    # submitted issues to both ty and langgraph for this
+    builder = StateGraph(FactoryState)  # ty: ignore[invalid-argument-type]
     # nodes
     builder.add_node("pm_agent", pm_agent)
     builder.add_node("gate_1", gate_1)

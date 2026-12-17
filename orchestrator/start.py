@@ -57,10 +57,7 @@ async def webhook_linear(request: Request, background_tasks: BackgroundTasks):
     # print(fields)
 
     # this will run run_pipeline in the background
-    # ty requires
-    background_tasks.add_task(
-        pipeline.run_pipeline, fields.ticket_id, fields.title, fields.state_type
-    )
+    background_tasks.add_task(pipeline.run_pipeline, fields.ticket_id, fields.title, fields.state_type)  # ty: ignore[invalid-argument-type] 
     return {"ok": True}
 
 

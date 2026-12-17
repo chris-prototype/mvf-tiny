@@ -1,4 +1,9 @@
 {
+  // ty config
+  "ty.diagnosticMode": "openFilesOnly",
+  "editor.inlayHints.enabled": "off",
+  "editor.formatOnSave": true,
+
   // files.exclude hides matching files as well as directories
   "files.exclude": {
     "database": true,
