@@ -1,26 +1,8 @@
 # .gitignore and .gitattributes are used to configure git
 # <name>/ matches folders and sub-folders
 
-# created by replit
-.agents/
-.replit
-.pythonlibs/
-
-# configured publish directory for vite
-_vite-out/
-
-# begings with _private
-_private*
-
-# created by MacOS
-*.DS_Store
-
-# created by NPM
-# ignores all node_modules folders
-**/node_modules/
-
-# created by javac
-**/classes/
+# database used for graph
+database/
 
 # python, pytest, ruff caches
 __pycache__/
@@ -33,3 +15,24 @@ build/
 
 # created by c and cpp
 **/out/
+
+# created by javac
+**/classes/
+
+# begings with _private
+_private*
+
+# created by MacOS
+*.DS_Store
+
+# created by replit
+.agents/
+.replit
+.pythonlibs/
+
+# configured publish directory for vite
+_vite-out/
+
+# created by NPM
+# ignores all node_modules folders
+**/node_modules/

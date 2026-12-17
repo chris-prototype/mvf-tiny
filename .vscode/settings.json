@@ -1,6 +1,7 @@
 {
   // files.exclude hides matching files as well as directories
   "files.exclude": {
+    "database": true,
     "mvf_tiny.egg-info": true,
     "build": true,
     "out": true,
