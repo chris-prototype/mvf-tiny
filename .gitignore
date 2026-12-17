@@ -22,10 +22,14 @@ _private*
 # created by javac
 **/classes/
 
-# python, pytest, and ruff caches
+# python, pytest, ruff caches
 __pycache__/
 .pytest_cache/
 .ruff_cache/
+
+# setup tools ( packageer)
+build/
+*.egg-info/
 
 # created by c and cpp
 **/out/

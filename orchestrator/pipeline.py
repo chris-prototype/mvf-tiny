@@ -38,7 +38,6 @@ async def create_app_infra(ticket_id: str, title: str) -> tuple[str, str]:
     return "hold", "hold"
 
 
-# background_tasks.add_task(pipeline.run_pipeline, fields.ticket_id, fields.title, fields.state_type)
 @traceable(run_type="chain")
 async def run_pipeline(ticket_id: str, title: str, state_type: str) -> None:
 

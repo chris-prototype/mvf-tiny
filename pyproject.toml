@@ -22,6 +22,7 @@ dependencies = [
     "pytest",
     "pytest-asyncio",
     "claude-agent-sdk",
+    "openrouter-agent-sdk",
     "anthropic",
     "pre-commit",
     "asgi-lifespan",

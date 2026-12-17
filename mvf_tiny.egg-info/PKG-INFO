@@ -12,6 +12,7 @@ Requires-Dist: uvicorn
 Requires-Dist: pytest
 Requires-Dist: pytest-asyncio
 Requires-Dist: claude-agent-sdk
+Requires-Dist: openrouter-agent-sdk
 Requires-Dist: anthropic
 Requires-Dist: pre-commit
 Requires-Dist: asgi-lifespan
