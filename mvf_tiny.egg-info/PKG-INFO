@@ -1,0 +1,17 @@
+Metadata-Version: 2.4
+Name: mvf-tiny
+Version: 0.1.0
+Requires-Dist: ty
+Requires-Dist: ruff
+Requires-Dist: langsmith
+Requires-Dist: langgraph
+Requires-Dist: langgraph-checkpoint-sqlite
+Requires-Dist: httpx
+Requires-Dist: fastapi
+Requires-Dist: uvicorn
+Requires-Dist: pytest
+Requires-Dist: pytest-asyncio
+Requires-Dist: claude-agent-sdk
+Requires-Dist: anthropic
+Requires-Dist: pre-commit
+Requires-Dist: asgi-lifespan

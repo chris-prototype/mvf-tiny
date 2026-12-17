@@ -10,8 +10,11 @@ alias p='python'
 alias py='pytest'
 alias c='clear'
 alias gha='gh auth status'
+
+# run in this order via pre-commit or manually
 alias rcf='ruff check --fix'
 alias rf='ruff format .'
+alias tc='ty check'
 
 
 # put in ~/.bashrc to have access for every shell

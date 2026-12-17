@@ -45,7 +45,8 @@ async def run_pipeline(ticket_id: str, title: str, state_type: str) -> None:
     # print(locals())
 
     # create the infrastructure using an agent
-    # repo_full, workspace_path = await create_app_infra(ticket_id, title)
+    repo_full, workspace_path = await create_app_infra(ticket_id, title)
+    print(repo_full, workspace_path)
 
     # invoke the graph using ticket_id, title, state_type
     config = {"configurable": {"thread_id": ticket_id}}

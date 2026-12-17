@@ -5,7 +5,7 @@ from typing import Any
 @dataclass
 class LinearWebhookFields:
     # level 0
-    title: str
+    title: str | None
     action: str | None
 
     # level 1
@@ -31,7 +31,7 @@ def extract_linear_webhook_fields(payload: dict[str, Any]) -> LinearWebhookField
         # Level 1 parameters
         #
         # the title of the issue which can change
-        title=data.get("title") or "Untitled",
+        title=data.get("title"),
         # each issue has a unique ID assigned to it by Linear
         ticket_id=data.get("id"),
         # both Linear defined and user defined ticket states have a unique ID in the same form as the issue ID

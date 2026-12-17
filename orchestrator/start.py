@@ -57,9 +57,11 @@ async def webhook_linear(request: Request, background_tasks: BackgroundTasks):
     # print(fields)
 
     # this will run run_pipeline in the background
-    background_tasks.add_task(
-        pipeline.run_pipeline, fields.ticket_id, fields.title, fields.state_type
-    )
+    # ty requires
+    if fields.ticket_id and fields.title and fields.state_type:
+        background_tasks.add_task(
+            pipeline.run_pipeline, fields.ticket_id, fields.title, fields.state_type
+        )
     return {"ok": True}
 
 

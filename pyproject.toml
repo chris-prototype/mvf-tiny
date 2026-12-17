@@ -1,13 +1,15 @@
 # pyproject.toml is similar to JavaScripts package.json
 # toml - tom's ( github cofounder ) obvious minimal language
 
-#
-# this is a section for project metadata and dependencies
-#
+# Standard boilerplate that installs setuptools and builds your package.
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
 
 # install using pip install .
 [project]
 name = "mvf-tiny"
+version = "0.1.0"
 dependencies = [
     "ty",
     "ruff",
@@ -25,14 +27,10 @@ dependencies = [
     "asgi-lifespan",
 ]
 
-#
 # this is a section header for pytest
-#
-
 [tool.pytest.ini_options]
 
-# suppresses loop scope warnings
-# provides a fresh event loop for each test
+# suppresses loop scope warnings - provides a fresh event loop for each test
 asyncio_default_fixture_loop_scope = "function"
 
 # silences deprecation warnings from langsmith
@@ -44,9 +42,8 @@ filterwarnings = [
 # passes -s to allow print statements to still print to the console
 addopts = "-qs"
 
+[tool.setuptools.packages.find]
+include = []
 
-# ruff check .
-
-# Run in this order
-# ruff check --fix
-# ruff format . 
+[tool.ty.environment]
+extra-paths = ["/home/codespace/.local/lib/python3.14/site-packages"]
