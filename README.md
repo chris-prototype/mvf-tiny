@@ -1,4 +1,4 @@
-MVF Tiny is a Python implementation of a minimum viable factory.
+mvf-tiny is a deconstruction and reduction from [minimum viable factory](https://github.com/ashtilawat/minimum-viable-factory)
 
 ```mermaid
 flowchart LR
@@ -6,4 +6,3 @@ flowchart LR
         A[git commit] --> B[ruff check] -->|pass| C[ruff format] -->|pass| D[ty check] -->|pass| E[commit created]
     end
 ```
-
