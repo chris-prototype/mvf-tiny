@@ -8,9 +8,7 @@ mvf-tiny is a deconstruction and reduction of [minimum viable factory](https://g
 ### Pre-commit - Python
 ```mermaid
 flowchart LR
-    subgraph pre-commit hook
-        A[git commit] --> B[ruff check] -->|pass| C[ruff format] -->|pass| D[ty check] -->|pass| E[commit created]
-    end
+    A[git commit] --> B[ruff check] -->|pass| C[ruff format] -->|pass| D[ty check] -->|pass| E[commit created]
 ```
 
 ### Front End Development - React/Vite
