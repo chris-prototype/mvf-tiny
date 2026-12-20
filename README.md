@@ -3,7 +3,7 @@
 ## Summary
 mvf-tiny is a deconstruction and reduction of [minimum viable factory](https://github.com/ashtilawat/minimum-viable-factory)
 
-## Workflow
+## Workflows
 
 ### Pre-commit - Python
 ```mermaid
@@ -22,3 +22,10 @@ flowchart LR
     F --> G[Deploy to Static GitHub Site]
     F --> H[Deploy to Backend Server]
 ```
+
+### Simplified Agent Orchestration - LangGraph
+```mermaid
+flowchart LR
+    A[pm_agent] --> B[architect_agent] --> C[dev_agent] --> D[review_agent] --> E[test_agent] --> F[deploy_agent]
+```
+
